@@ -14,3 +14,12 @@ Today I had network and analysis examination.
 12.12.2026 All exams are finished.
 13.12.2026 will start reviewing and fixing the repositories.
 14.12.2026 Reviewed first project of the repositorie, updated my LinkedIn, started ne book "Making into embedded systems by Elecia white"
+15.12.2026 Completed first chapter of Making into embedded systems found this lines for me.
+"The goal is to write the
+comment for someone just like you, looking at the code a year from when you wrote
+it. By that time, future-you will probably be working on something different and have
+forgotten exactly what creative solution past-you came up with. Future-you probably
+doesn’t even remember writing this code, so help yourself out with a bit of orienta‐
+tion. In general, though, assume the reader will have your brains and your general
+background, so document what the code does, not how it does it."
+Challenging my self by reading 2 book at once the other one is "Bare Metal C: Embedded programming for real world by Steve oualline."
