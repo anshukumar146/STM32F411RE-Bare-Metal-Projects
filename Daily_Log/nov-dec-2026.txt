@@ -23,3 +23,4 @@ doesn’t even remember writing this code, so help yourself out with a bit of or
 tion. In general, though, assume the reader will have your brains and your general
 background, so document what the code does, not how it does it."
 Challenging my self by reading 2 book at once the other one is "Bare Metal C: Embedded programming for real world by Steve oualline."
+17.12.2026 Going home for winter holidays.
