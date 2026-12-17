@@ -24,3 +24,14 @@ tion. In general, though, assume the reader will have your brains and your gener
 background, so document what the code does, not how it does it."
 Challenging my self by reading 2 book at once the other one is "Bare Metal C: Embedded programming for real world by Steve oualline."
 17.12.2026 Going home for winter holidays.
+18.12.2026 still on train. found some interesting points from Bare Metal C: Embedded programming for real world book. "In	embedded
+programming,	“optimized”	can	be	a	dirty	word,	so	it’s	important	to	understand
+what	happened	here.	Essentially,	the	C	compiler	looked	at	the	line
+printf("Hello	World!\n");	and	decided	it	was	identical	to	the	following:
+puts("Hello	World!");
+The	truth	is	that	these	functions	aren’t	actually	identical:	puts	is	a	simple,
+efficient	function,	whereas	printf	is	a	large,	complex	one.	But	the	programmer
+isn’t	using	any	of	the	advanced	printf	features,	so	the	optimizer	decided	to
+rewrite	the	code	to	make	it	better.	As	a	result,	our	printf	call	became	puts	and
+the	end-of-line	character	(\n)	was	removed	from	the	string,	as	the	puts	call	adds
+one	automatically."
