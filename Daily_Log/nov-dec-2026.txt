@@ -35,3 +35,4 @@ isn’t	using	any	of	the	advanced	printf	features,	so	the	optimizer	decided	to
 rewrite	the	code	to	make	it	better.	As	a	result,	our	printf	call	became	puts	and
 the	end-of-line	character	(\n)	was	removed	from	the	string,	as	the	puts	call	adds
 one	automatically."
+i reached home today.
