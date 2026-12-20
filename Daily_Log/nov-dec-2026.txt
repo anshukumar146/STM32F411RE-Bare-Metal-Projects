@@ -37,3 +37,4 @@ the	end-of-line	character	(\n)	was	removed	from	the	string,	as	the	puts	call	add
 one	automatically."
 i reached home today.
 19.12.2026 currently on chapter 5 of bare metal C book.
+20.12.2026 completed till chapter 6.
