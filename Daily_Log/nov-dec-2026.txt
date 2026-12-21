@@ -38,3 +38,4 @@ one	automatically."
 i reached home today.
 19.12.2026 currently on chapter 5 of bare metal C book.
 20.12.2026 completed till chapter 6.
+21.12.2026 took rest.
