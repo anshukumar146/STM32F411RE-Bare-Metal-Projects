@@ -43,3 +43,4 @@ i reached home today.
 25.12.2026 midway till chapter 8.
 26.12.2026 just review UART protocol.
 27.12.2026 Completed freeRTOS and RTC.
+28.12.2026 from the next project I'll switch from comple strach bare metal to CMSIS Bare metal programming.
