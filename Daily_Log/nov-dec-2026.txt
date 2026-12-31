@@ -46,3 +46,4 @@ i reached home today.
 28.12.2026 from the next project I'll switch from comple strach bare metal to CMSIS Bare metal programming.
 29.12.2026 played games.:)
 30.12.2026 Started chapter 9.
+31.12.2026 found an amazing article on UART PROTOCOL on analog.com
