@@ -48,3 +48,4 @@ i reached home today.
 30.12.2026 Started chapter 9.
 31.12.2026 found an amazing article on UART PROTOCOL on analog.com
 1.01.2027 Happy New year to all.
+2.01.2027 I'll make new text file for January tommorow. also I am reading some published articles on communication protocols.
